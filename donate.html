@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate | Ojelabi Abiola Tenigbola Foundation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="animations.css">
+</head>
+<body class="bg-slate-50 font-sans text-slate-900">
+
+    <nav class="bg-white border-b sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex flex-col lg:flex-row justify-between items-center gap-4">
+            <a href="index.html" class="text-center lg:text-left">
+                <h1 class="font-black text-blue-900 text-lg md:text-xl uppercase tracking-tighter leading-none">
+                    Ojelabi Abiola Tenigbola Foundation
+                </h1>
+                <p class="text-[10px] text-blue-600 font-bold tracking-[0.2em] uppercase mt-1">Raising Dignity • Preventing Harm</p>
+            </a>
+
+            <div class="hidden lg:flex space-x-6 text-xs font-bold uppercase text-slate-600 items-center">
+                <a href="index.html" class="hover:text-blue-700">Home</a>
+                <a href="about.html" class="hover:text-blue-700">About</a>
+                <a href="programs.html" class="hover:text-blue-700">Programs</a>
+                <a href="gallery.html" class="hover:text-blue-700">Gallery</a>
+                <a href="news.html" class="hover:text-blue-700">News</a>
+                <a href="contact.html" class="hover:text-blue-700">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="py-16 px-6">
+        <div class="max-w-3xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-5xl font-black text-slate-900 mb-4">Support Our Mission</h2>
+                <p class="text-slate-600 leading-relaxed">Your contribution directly funds value formation programs and SGBV prevention workshops for schools and communities.</p>
+            </div>
+
+            <div class="scale-in bg-white p-8 md:p-12 rounded-3xl shadow-xl border border-slate-100">
+                <div class="flex items-center justify-center mb-8">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center text-blue-700 text-2xl">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+                </div>
+
+                <h3 class="text-xl font-bold mb-6 text-center text-blue-900">Direct Bank Transfer</h3>
+                
+                <div class="bg-blue-50 border border-blue-100 rounded-2xl p-6 md:p-8 space-y-6">
+                    <div>
+                        <label class="block text-[10px] text-blue-400 uppercase font-black tracking-widest mb-1">Bank Name</label>
+                        <p class="text-lg font-bold text-slate-800">Zenith Bank PLC</p>
+                    </div>
+
+                    <div>
+                        <label class="block text-[10px] text-blue-400 uppercase font-black tracking-widest mb-1">Account Name</label>
+                        <p class="text-lg font-bold text-slate-800 uppercase">Ojelabi Abiola Tenigbola Foundation</p>
+                    </div>
+
+                    <div class="flex justify-between items-end bg-white p-4 rounded-xl border border-blue-200">
+                        <div>
+                            <label class="block text-[10px] text-slate-400 uppercase font-bold mb-1">Account Number</label>
+                            <p id="accNumber" class="text-2xl md:text-3xl font-black text-blue-900 tracking-wider">1004384507</p>
+                        </div>
+                        <button onclick="copyToClipboard('1004384507')" class="btn-animate bg-blue-700 text-white px-4 py-3 rounded-lg hover:bg-blue-800 transition flex items-center gap-2 font-bold text-sm">
+                            <i class="fa-regular fa-copy"></i> Copy
+                        </button>
+                    </div>
+                </div>
+
+                <div class="mt-8 text-center">
+                    <p class="text-sm text-slate-500 italic">
+                        <i class="fa-solid fa-circle-info mr-1 text-blue-500"></i> 
+                        Please send your transfer receipt to <span class="font-bold text-blue-700">oatfoundation@gmail.com</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-slate-900 text-slate-400 py-16 px-6">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-12 items-center">
+            <div class="flex flex-col items-center md:items-start">
+                <img src="OAT Logo.jpeg" alt="OAT Foundation Logo" class="h-28 w-auto object-contain mb-6">
+                <p class="text-sm text-center md:text-left leading-relaxed">
+                    Intervening before harm, shaping character, conscience, and responsibility for a safer tomorrow.
+                </p>
+            </div>
+            
+            <div class="text-center md:text-left">
+                <h4 class="text-white font-bold mb-6 underline decoration-blue-600 underline-offset-8">Quick Links</h4>
+                <ul class="space-y-3 text-sm">
+                    <li><a href="about.html" class="hover:text-white transition">About the Founder</a></li>
+                    <li><a href="programs.html" class="hover:text-white transition">Our Prevention Model</a></li>
+                    <li><a href="news.html" class="hover:text-white transition">News & Updates</a></li>
+                    <li><a href="volunteer.html" class="hover:text-white transition">Join the Movement</a></li>
+                </ul>
+            </div>
+
+            <div class="md:text-right flex flex-col items-center md:items-end">
+                <p class="text-white font-bold mb-2 uppercase tracking-widest text-sm italic">"Raising Dignity. Preventing Harm."</p>
+                <p class="text-[10px] text-slate-500">© 2025 Ojelabi Abiola Tenigbola Foundation</p>
+                <div class="flex space-x-5 mt-6">
+                    <a href="https://www.facebook.com/share/1DciTH2vn9/" class="text-slate-400 hover:text-white transition"><i class="fa-brands fa-facebook-f text-xl"></i></a>
+                    <a href="https://www.instagram.com/oat088?igsh=MXE5NGZzaTVjYWw3NA==&utm_source=ig_contact_invite" class="text-slate-400 hover:text-white transition"><i class="fa-brands fa-instagram text-xl"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="lg:hidden fixed bottom-0 left-0 right-0 bg-white border-t border-slate-200 flex justify-around items-center py-2 z-50 shadow-[0_-2px_10px_rgba(0,0,0,0.08)]">
+        <a href="index.html" class="flex flex-col items-center flex-1 py-1 text-slate-500">
+            <i class="fa-solid fa-house text-lg"></i>
+            <span class="text-[10px] font-bold uppercase mt-1">Home</span>
+        </a>
+        <a href="about.html" class="flex flex-col items-center flex-1 py-1 text-slate-500">
+            <i class="fa-solid fa-circle-info text-lg"></i>
+            <span class="text-[10px] font-bold uppercase mt-1">About</span>
+        </a>
+        <a href="donate.html" class="flex flex-col items-center flex-1 -mt-8">
+            <div class="bg-blue-700 text-white p-4 rounded-full border-4 border-white shadow-lg">
+                <i class="fa-solid fa-heart"></i>
+            </div>
+            <span class="text-[10px] font-bold uppercase mt-1 text-blue-700 font-black">Donate</span>
+        </a>
+        <a href="news.html" class="flex flex-col items-center flex-1 py-1 text-slate-500">
+            <i class="fa-solid fa-newspaper text-lg"></i>
+            <span class="text-[10px] font-bold uppercase mt-1">News</span>
+        </a>
+        <a href="contact.html" class="flex flex-col items-center flex-1 py-1 text-slate-500">
+            <i class="fa-solid fa-envelope text-lg"></i>
+            <span class="text-[10px] font-bold uppercase mt-1">Contact</span>
+        </a>
+    </div>
+
+    <div class="h-20 lg:hidden"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

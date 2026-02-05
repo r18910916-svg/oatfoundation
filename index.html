@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ojelabi Abiola Tenigbola Foundation</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="animations.css">
+
+    <style>
+        .animated-gradient {
+            background: linear-gradient(-45deg, #020617, #1e3a8a, #1e40af, #020617);
+            background-size: 400% 400%;
+            animation: gradientMove 12s ease infinite;
+        }
+
+        @keyframes gradientMove {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        html { scroll-behavior: smooth; }
+
+        .count-box {
+            background: rgba(255,255,255,0.08);
+            border: 1px solid rgba(255,255,255,0.15);
+            backdrop-filter: blur(6px);
+        }
+    </style>
+</head>
+
+<body class="bg-slate-50 font-sans text-slate-900 overflow-x-hidden">
+
+<nav class="bg-white border-b sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex flex-col lg:flex-row justify-between items-center gap-4">
+        <a href="index.html">
+            <h1 class="font-black text-blue-900 text-lg md:text-xl uppercase tracking-tighter leading-none">
+                Ojelabi Abiola Tenigbola Foundation
+            </h1>
+            <p class="text-[10px] text-blue-600 font-bold tracking-[0.2em] uppercase mt-1">
+                Raising Dignity • Preventing Harm
+            </p>
+        </a>
+    </div>
+</nav>
+
+<section class="relative min-h-[90vh] flex items-center justify-center animated-gradient text-white px-6">
+    <div class="max-w-5xl w-full text-center" data-aos="fade-up">
+
+        <!-- VALENTINE SPECIAL -->
+        <div class="mb-16">
+            <p class="text-pink-300 font-black uppercase tracking-[0.35em] text-[10px] mb-4">
+                Valentine Special Date
+            </p>
+
+            <h3 class="text-3xl md:text-5xl font-black uppercase tracking-tight mb-4">
+                Love With Reverence
+            </h3>
+
+            <p class="text-blue-100 text-sm md:text-base max-w-3xl mx-auto mb-6">
+                Equal in Dignity. Unique in Roles.  
+                Join our Valentine gathering addressing love, consent, dignity, and prevention of SGBV.
+            </p>
+
+            <p class="text-xs md:text-sm text-blue-200 mb-8">
+                📅 Feb 14, 2026 • ⏰ 4PM WAT <br>
+                📍 Living Grace Intl. Church, Ilorin • 💻 Google Meet
+            </p>
+
+            <!-- COUNTDOWN -->
+            <div class="flex justify-center gap-4 mb-8 text-center">
+                <div class="count-box px-4 py-3 rounded-xl">
+                    <div id="days" class="text-2xl font-black">00</div>
+                    <span class="text-[10px] uppercase tracking-widest">Days</span>
+                </div>
+                <div class="count-box px-4 py-3 rounded-xl">
+                    <div id="hours" class="text-2xl font-black">00</div>
+                    <span class="text-[10px] uppercase tracking-widest">Hours</span>
+                </div>
+                <div class="count-box px-4 py-3 rounded-xl">
+                    <div id="minutes" class="text-2xl font-black">00</div>
+                    <span class="text-[10px] uppercase tracking-widest">Minutes</span>
+                </div>
+                <div class="count-box px-4 py-3 rounded-xl">
+                    <div id="seconds" class="text-2xl font-black">00</div>
+                    <span class="text-[10px] uppercase tracking-widest">Seconds</span>
+                </div>
+            </div>
+
+            <a href="programs.html"
+               class="inline-block bg-white text-blue-900 px-10 py-4 rounded-full font-bold uppercase text-xs tracking-widest shadow-xl hover:scale-105 transition">
+                View Event Program
+            </a>
+        </div>
+
+        <!-- MAIN HERO MESSAGE -->
+        <h2 class="text-4xl md:text-7xl font-black uppercase leading-[0.95] tracking-tighter mb-8">
+            Prevention at the Roots<br>
+            <span class="text-blue-200">Intervening Before Harm Occurs.</span>
+        </h2>
+
+        <p class="text-blue-100 text-sm md:text-lg mb-12 max-w-3xl mx-auto leading-relaxed">
+            Raising Dignity. Preventing Harm.  
+            OATF is a values-driven organization preventing Sexual and Gender-Based Violence by shaping emotionally healthy individuals and engaging men as allies.
+        </p>
+
+        <div class="flex flex-col md:flex-row gap-4 justify-center">
+            <a href="programs.html" class="bg-blue-600 px-10 py-4 rounded-full font-bold uppercase text-xs tracking-widest">
+                Our Model
+            </a>
+            <a href="contact.html" class="bg-white text-blue-900 px-10 py-4 rounded-full font-bold uppercase text-xs tracking-widest">
+                Contact Us
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<script>
+    const eventDate = new Date("February 14, 2026 16:00:00").getTime();
+
+    setInterval(() => {
+        const now = new Date().getTime();
+        const distance = eventDate - now;
+
+        document.getElementById("days").innerText = Math.floor(distance / (1000 * 60 * 60 * 24));
+        document.getElementById("hours").innerText = Math.floor((distance / (1000 * 60 * 60)) % 24);
+        document.getElementById("minutes").innerText = Math.floor((distance / (1000 * 60)) % 60);
+        document.getElementById("seconds").innerText = Math.floor((distance / 1000) % 60);
+    }, 1000);
+</script>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>AOS.init({ once: true });</script>
+
+</body>
+</html>
+
+
+    <section class="py-24 px-6 bg-white">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-8 stagger-container">
+            
+            <div class="stagger-item hover-lift bg-white p-10 rounded-3xl shadow-[0_10px_40px_rgba(0,0,0,0.04)] border border-slate-50 flex flex-col" data-aos="fade-up" data-aos-delay="100">
+                <div class="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center text-blue-700 mb-8">
+                    <i class="fa-solid fa-graduation-cap text-xl"></i>
+                </div>
+                <h3 class="text-xl font-black text-slate-900 mb-4 uppercase tracking-tight">Value Formation</h3>
+                <p class="text-slate-500 text-sm leading-relaxed">Focusing on early intervention to build character before harmful behaviors take root.</p>
+            </div>
+
+            <div class="stagger-item hover-lift bg-white p-10 rounded-3xl shadow-[0_10px_40px_rgba(0,0,0,0.04)] border border-slate-50 flex flex-col" data-aos="fade-up" data-aos-delay="300">
+                <div class="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center text-blue-700 mb-8">
+                    <i class="fa-solid fa-house-chimney text-xl"></i>
+                </div>
+                <h3 class="text-xl font-black text-slate-900 mb-4 uppercase tracking-tight">Family Systems</h3>
+                <p class="text-slate-500 text-sm leading-relaxed">Engaging parents and caregivers to create safe, dignified home environments.</p>
+            </div>
+
+            <div class="stagger-item hover-lift bg-white p-10 rounded-3xl shadow-[0_10px_40px_rgba(0,0,0,0.04)] border border-slate-50 flex flex-col" data-aos="fade-up" data-aos-delay="500">
+                <div class="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center text-blue-700 mb-8">
+                    <i class="fa-solid fa-bullhorn text-xl"></i>
+                </div>
+                <h3 class="text-xl font-black text-slate-900 mb-4 uppercase tracking-tight">Community Advocacy</h3>
+                <p class="text-slate-500 text-sm leading-relaxed">Partnering with institutions to spread awareness and implement prevention policies.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="bg-slate-900 text-slate-400 py-16 px-6">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-12 items-center text-center md:text-left">
+            <div>
+                <img src="OAT Logo.jpeg" class="h-24 w-auto mx-auto md:mx-0 mb-6">
+                <p class="text-xs">+234 806 514 0376<br>oatfoundation@gmail.com</p>
+            </div>
+            <div class="flex flex-col items-center">
+                <p class="text-white font-bold italic mb-6 uppercase tracking-widest text-xs">"Raising Dignity. Preventing Harm."</p>
+                <div class="flex space-x-6">
+                    <a href="https://www.facebook.com/share/1DciTH2vn9/" class="hover:text-white transition"><i class="fa-brands fa-facebook-f text-lg"></i></a>
+                    <a href="https://www.instagram.com/oat088?igsh=MXE5NGZzaTVjYWw3NA==&utm_source=ig_contact_invite" class="hover:text-white transition"><i class="fa-brands fa-instagram text-lg"></i></a>
+                    <a href="https://x.com/OATFoundation" class="hover:text-white transition"><i class="fa-brands fa-x-twitter text-lg"></i></a>
+                    <a href="tiktok.com/@oatfoundation" class="hover:text-white transition"><i class="fa-brands fa-tiktok text-lg"></i></a>
+                </div>
+            </div>
+            <div class="md:text-right flex flex-col items-center md:items-end">
+                <img src="Head.jpeg" class="h-20 w-auto mb-4 opacity-90 hover:opacity-100 transition">
+                <p class="text-[10px] uppercase tracking-widest">© 2025 OAT Foundation</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+    </script>
+    <div class="lg:hidden fixed bottom-0 left-0 right-0 bg-white border-t border-slate-200 flex justify-around items-center py-2 z-50 shadow-[0_-2px_10px_rgba(0,0,0,0.08)]">
+        <a href="index.html" class="flex flex-col items-center flex-1 py-1 text-slate-500">
+            <i class="fa-solid fa-house text-lg"></i>
+            <span class="text-[10px] font-bold uppercase mt-1">Home</span>
+        </a>
+        <a href="about.html" class="flex flex-col items-center flex-1 py-1 text-slate-500">
+            <i class="fa-solid fa-circle-info text-lg"></i>
+            <span class="text-[10px] font-bold uppercase mt-1">About</span>
+        </a>
+        <a href="programs.html" class="flex flex-col items-center flex-1 -mt-8">
+            <div class="bg-blue-700 text-white p-4 rounded-full border-4 border-white shadow-lg">
+                <i class="fa-solid fa-hands-holding-child"></i>
+            </div>
+            <span class="text-[10px] font-bold uppercase mt-1 text-blue-700 font-black">Programs</span>
+        </a>
+        <a href="news.html" class="flex flex-col items-center flex-1 py-1 text-slate-500">
+            <i class="fa-solid fa-newspaper text-lg"></i>
+            <span class="text-[10px] font-bold uppercase mt-1">News</span>
+        </a>
+        <a href="contact.html" class="flex flex-col items-center flex-1 py-1 text-slate-500">
+            <i class="fa-solid fa-envelope text-lg"></i>
+            <span class="text-[10px] font-bold uppercase mt-1">Contact</span>
+        </a>
+    </div>
+
+    <div class="h-20 lg:hidden"></div>
+</body>
+</html>
